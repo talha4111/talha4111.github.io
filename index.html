@@ -67,6 +67,7 @@
                     <span class="skill-tag">🤖 XGBoost, Optuna & AI/ML</span>
                     <span class="skill-tag">🧠 Multimodal RAG & ChromaDB</span>
                     <span class="skill-tag">🔌 MCP Server & Hybrid RAG (BM25/RRF)</span>
+                    <span class="skill-tag">🛡️ TruthGate LLMOps, Guardrails &amp; FastAPI</span>
                     <span class="skill-tag">📊 Binance Futures & QuantConnect</span>
                     <span class="skill-tag">⚛️ React 19, TS 6 & Capacitor APK</span>
                     <span class="skill-tag">⚙️ C++20 MAPF, C99 & Java 11+</span>
@@ -80,7 +81,7 @@
     <section id="metrics" class="metrics-section">
         <div class="stats-grid">
             <div class="stat-card glass-panel">
-                <div class="stat-number">9</div>
+                <div class="stat-number">10</div>
                 <div class="stat-label" data-tr="Üretim Seviyesi Açık Kaynak Proje" data-en="Production-Grade Open Source Projects">Üretim Seviyesi Açık Kaynak Proje</div>
             </div>
             <div class="stat-card glass-panel">
@@ -101,7 +102,7 @@
         <div class="competency-grid">
             <div class="comp-card glass-panel">
                 <h3 data-tr="🤖 Yapay Zeka & Makine Öğrenmesi" data-en="🤖 AI & Machine Learning">🤖 Yapay Zeka & Makine Öğrenmesi</h3>
-                <p>XGBoost, Random Forest, Scikit-Learn, Optuna (Hiperparametre Optimizasyonu), Triple-Barrier Etiketleme, Brier Skill Kalibrasyonu, Model Context Protocol (<code>stdio</code> MCP Server — WorkBuddy / Claude / Cursor Ajan Entegrasyonu), LangChain (LCEL), ChromaDB (Vektör DB), Google Gemini 2.5/2.0 Flash Vision & Embeddings, OpenAI Whisper (ASR), Hugging Face BERT, TensorFlow/Keras (Bi-LSTM), Sıfırdan KNN & CART Karar Ağacı (Gini Impurity).</p>
+                <p>XGBoost, Random Forest, Scikit-Learn, Optuna (Hiperparametre Optimizasyonu), Triple-Barrier Etiketleme, Brier Skill Kalibrasyonu, LLMOps Quality Gate &amp; Halüsinasyon Regresyonu (TruthGate), Hibrit Arama (Okapi BM25 + RRF), Model Context Protocol (<code>stdio</code> MCP Server — WorkBuddy / Claude / Cursor Ajan Entegrasyonu), LangChain (LCEL), ChromaDB (Vektör DB), Google Gemini 2.5/2.0 Flash Vision & Embeddings, OpenAI Whisper (ASR), Hugging Face BERT, TensorFlow/Keras (Bi-LSTM), Sıfırdan KNN & CART Karar Ağacı (Gini Impurity).</p>
             </div>
             <div class="comp-card glass-panel">
                 <h3 data-tr="📈 Kantitatif Finans & Algoritmik Trading" data-en="📈 Quantitative Finance & Algorithmic Trading">📈 Kantitatif Finans & Algoritmik Trading</h3>
@@ -109,11 +110,11 @@
             </div>
             <div class="comp-card glass-panel">
                 <h3 data-tr="💻 Full-Stack, Mobil & Masaüstü" data-en="💻 Full-Stack, Mobile & Desktop">💻 Full-Stack, Mobil & Masaüstü</h3>
-                <p>Python, TypeScript 6, JavaScript (ES6+), React 19, Vite 8, Tailwind CSS 4, Zustand, Dexie.js (Offline-First IndexedDB), Capacitor 8 (Android APK), Flask (SSE Streaming), Streamlit (Çok Sayfalı FinTech Mimari), Java Swing (SwingWorker, Graphics2D), PyQt5.</p>
+                <p>Python, TypeScript 6, JavaScript (ES6+), React 19, Vite 8, Tailwind CSS 4, Zustand, Dexie.js (Offline-First IndexedDB), Capacitor 8 (Android APK), FastAPI (REST API), Flask (SSE Streaming), Streamlit (Çok Sayfalı FinTech Mimari), Java Swing (SwingWorker, Graphics2D), PyQt5.</p>
             </div>
             <div class="comp-card glass-panel">
                 <h3 data-tr="🛡️ Sistem Programlama, Veri & Güvenlik" data-en="🛡️ Systems Programming, Data & Security">🛡️ Sistem Programlama, Veri & Güvenlik</h3>
-                <p>C++20 (CMake, CBS &amp; Space-Time A* MAPF, Winsock2/POSIX HTTP, Zero-RTTI OOP), C (C99), Java (Java 11+), SQL (SQLite, PostgreSQL, 3NF Normalizasyon), NIST PBKDF2-SHA256 (310.000 İterasyon), RFC 6238 TOTP 2FA, Uygulama Katmanı WAF (Rate Limiter), Selenium WebDriver, Paramiko SSH/SFTP, Git, Vitest.</p>
+                <p>C++20 (CMake, CBS &amp; Space-Time A* MAPF, Winsock2/POSIX HTTP, Zero-RTTI OOP), C (C99), Java (Java 11+), SQL (SQLite, PostgreSQL, 3NF Normalizasyon), NIST PBKDF2-SHA256 (310.000 İterasyon), RFC 6238 TOTP 2FA, Uygulama Katmanı WAF (Rate Limiter), Selenium WebDriver, Paramiko SSH/SFTP, Docker, Git, GitHub Actions CI, Vitest, Pytest.</p>
             </div>
         </div>
     </section>
@@ -165,6 +166,26 @@
         </div>
 
         <div class="projects-grid">
+            <div class="project-card glass-panel">
+                <div class="project-header">
+                    <h3>🛡️ TruthGate (LLMOps Quality Gate)</h3>
+                    <div class="project-links">
+                        <a href="https://github.com/talha4111/TruthGate" target="_blank">GitHub ↗</a>
+                    </div>
+                </div>
+                <p class="project-desc" data-tr="Kurumsal RAG ve AI asistanları için halüsinasyon regresyonu ve CI/CD sürüm kapısı platformu. E-ticaret, bankacılık (SPK/MASAK) ve telekom/sigorta dokümanlarından 5 tuzak kategorisinde otomatik zorlu sınav üretir; 3 katmanlı yargıç (sayısal halüsinasyon, PII/prompt-injection engeli, cümle düzeyi kaynak sadakati), sıfır bağımlılıklı BM25+RRF getirici, A/B Arena (Gemini/OpenAI/Groq/Ollama + Zero-Key Simulation), eşik altında exit code 1 ile GitHub Actions PR bloklayan CLI, FastAPI karanlık tema paneli, SQLite denetim günlüğü, Docker ve 27 Pytest testi içerir." data-en="Enterprise AI/RAG hallucination regression and CI/CD quality gate platform. Synthesizes 5-category adversarial exams from e-commerce, banking (compliance), and telecom/insurance policy docs; features a 3-layer judge (numeric hallucination, PII/prompt-injection guardrails, claim-level faithfulness), zero-dependency BM25+RRF retriever, multi-provider A/B Arena (Gemini/OpenAI/Groq/Ollama + Zero-Key Simulation), CLI exit-code 1 GitHub Actions PR blocker, FastAPI dark dashboard, SQLite audit log, Docker, and 27 Pytest tests.">Kurumsal RAG ve AI asistanları için halüsinasyon regresyonu ve CI/CD sürüm kapısı platformu. E-ticaret, bankacılık (SPK/MASAK) ve telekom/sigorta dokümanlarından 5 tuzak kategorisinde otomatik zorlu sınav üretir; 3 katmanlı yargıç (sayısal halüsinasyon, PII/prompt-injection engeli, cümle düzeyi kaynak sadakati), sıfır bağımlılıklı BM25+RRF getirici, A/B Arena (Gemini/OpenAI/Groq/Ollama + Zero-Key Simulation), eşik altında <code>exit code 1</code> ile GitHub Actions PR bloklayan CLI, <strong>FastAPI</strong> karanlık tema paneli, SQLite denetim günlüğü, Docker ve 27 Pytest testi içerir.</p>
+                <div class="project-techs">
+                    <span>Python</span>
+                    <span>FastAPI</span>
+                    <span>LLMOps / Guardrails</span>
+                    <span>BM25 + RRF</span>
+                    <span>CLI Exit Gate</span>
+                    <span>SQLite</span>
+                    <span>Docker</span>
+                    <span>Pytest (27)</span>
+                </div>
+            </div>
+
             <div class="project-card glass-panel">
                 <div class="project-header">
                     <h3>🤖 RoverFleet MAPF (C++20)</h3>
